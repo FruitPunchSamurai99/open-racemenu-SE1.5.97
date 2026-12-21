@@ -1,0 +1,1171 @@
+<?xml version='1.0' encoding='utf-8'?>
+<swf _xmlExportMajor="2" _xmlExportMinor="1" type="SWF" charset="UTF-8" compression="ZLIB" encrypted="false" frameCount="1" frameRate="30.0" gfx="false" hasEndTag="true" version="10">
+  <displayRect type="RECT" Xmin="0" Xmax="800" Ymin="0" Ymax="800" nbits="11" />
+  <tags>
+    <item type="FileAttributesTag" actionScript3="false" forceWriteAsLong="false" hasMetadata="false" noCrossDomainCache="false" reservedA="false" reservedB="0" swfRelativeUrls="false" useDirectBlit="false" useGPU="false" useNetwork="false" />
+    <item type="SetBackgroundColorTag" forceWriteAsLong="false">
+      <backgroundColor type="RGB" red="0" green="0" blue="0" />
+    </item>
+    <item type="DefineShapeTag" forceWriteAsLong="true" shapeId="1">
+      <shapeBounds type="RECT" Xmax="84" Xmin="-83" Ymax="21" Ymin="-21" nbits="8" />
+      <shapes type="SHAPEWITHSTYLE" numFillBits="1" numLineBits="0">
+        <fillStyles type="FILLSTYLEARRAY">
+          <fillStyles>
+            <item type="FILLSTYLE" bitmapId="0" fillStyleType="0">
+              <color type="RGB" blue="128" green="128" red="128" />
+            </item>
+          </fillStyles>
+        </fillStyles>
+        <lineStyles type="LINESTYLEARRAY">
+          <lineStyles />
+          <lineStyles2 />
+        </lineStyles>
+        <shapeRecords>
+          <item type="StyleChangeRecord" fillStyle0="0" fillStyle1="1" lineStyle="0" moveBits="8" moveDeltaX="-83" moveDeltaY="0" numFillBits="0" numLineBits="0" stateFillStyle0="false" stateFillStyle1="true" stateLineStyle="false" stateMoveTo="true" stateNewStyles="false" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="19" anchorDeltaY="-2" controlDeltaX="2" controlDeltaY="-19" numBits="4" />
+          <item type="StraightEdgeRecord" deltaX="125" deltaY="0" generalLineFlag="false" numBits="6" vertLineFlag="false" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="2" anchorDeltaY="19" controlDeltaX="19" controlDeltaY="2" numBits="4" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="-19" anchorDeltaY="2" controlDeltaX="-2" controlDeltaY="19" numBits="4" />
+          <item type="StraightEdgeRecord" deltaX="-125" deltaY="0" generalLineFlag="false" numBits="6" vertLineFlag="false" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="-2" anchorDeltaY="-19" controlDeltaX="-19" controlDeltaY="-2" numBits="4" />
+          <item type="EndShapeRecord" endOfShape="0" />
+        </shapeRecords>
+      </shapes>
+    </item>
+    <item type="DefineSpriteTag" forceWriteAsLong="true" frameCount="1" hasEndTag="true" spriteId="2">
+      <subTags>
+        <item type="PlaceObject2Tag" characterId="1" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="false" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="0" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="0" translateY="0" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+      </subTags>
+    </item>
+    <item type="DefineShapeTag" forceWriteAsLong="true" shapeId="3">
+      <shapeBounds type="RECT" Xmax="74" Xmin="-74" Ymax="52" Ymin="-52" nbits="8" />
+      <shapes type="SHAPEWITHSTYLE" numFillBits="1" numLineBits="0">
+        <fillStyles type="FILLSTYLEARRAY">
+          <fillStyles>
+            <item type="FILLSTYLE" bitmapId="0" fillStyleType="0">
+              <color type="RGB" blue="128" green="128" red="128" />
+            </item>
+          </fillStyles>
+        </fillStyles>
+        <lineStyles type="LINESTYLEARRAY">
+          <lineStyles />
+          <lineStyles2 />
+        </lineStyles>
+        <shapeRecords>
+          <item type="StyleChangeRecord" fillStyle0="0" fillStyle1="1" lineStyle="0" moveBits="8" moveDeltaX="-71" moveDeltaY="-42" numFillBits="0" numLineBits="0" stateFillStyle0="false" stateFillStyle1="true" stateLineStyle="false" stateMoveTo="true" stateNewStyles="false" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="18" anchorDeltaY="8" controlDeltaX="10" controlDeltaY="-15" numBits="4" />
+          <item type="StraightEdgeRecord" deltaX="108" deltaY="62" generalLineFlag="true" numBits="6" vertLineFlag="false" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="-7" anchorDeltaY="17" controlDeltaX="14" controlDeltaY="11" numBits="4" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="-17" anchorDeltaY="-8" controlDeltaX="-11" controlDeltaY="16" numBits="4" />
+          <item type="StraightEdgeRecord" deltaX="-108" deltaY="-63" generalLineFlag="true" numBits="6" vertLineFlag="false" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="9" anchorDeltaY="-18" controlDeltaX="-16" controlDeltaY="-10" numBits="4" />
+          <item type="EndShapeRecord" endOfShape="0" />
+        </shapeRecords>
+      </shapes>
+    </item>
+    <item type="DefineSpriteTag" forceWriteAsLong="true" frameCount="1" hasEndTag="true" spriteId="4">
+      <subTags>
+        <item type="PlaceObject2Tag" characterId="3" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="false" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="0" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="0" translateY="0" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+      </subTags>
+    </item>
+    <item type="DefineShapeTag" forceWriteAsLong="true" shapeId="5">
+      <shapeBounds type="RECT" Xmax="52" Xmin="-52" Ymax="74" Ymin="-74" nbits="8" />
+      <shapes type="SHAPEWITHSTYLE" numFillBits="1" numLineBits="0">
+        <fillStyles type="FILLSTYLEARRAY">
+          <fillStyles>
+            <item type="FILLSTYLE" bitmapId="0" fillStyleType="0">
+              <color type="RGB" blue="128" green="128" red="128" />
+            </item>
+          </fillStyles>
+        </fillStyles>
+        <lineStyles type="LINESTYLEARRAY">
+          <lineStyles />
+          <lineStyles2 />
+        </lineStyles>
+        <shapeRecords>
+          <item type="StyleChangeRecord" fillStyle0="0" fillStyle1="1" lineStyle="0" moveBits="8" moveDeltaX="-42" moveDeltaY="-71" numFillBits="0" numLineBits="0" stateFillStyle0="false" stateFillStyle1="true" stateLineStyle="false" stateMoveTo="true" stateNewStyles="false" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="10" anchorDeltaY="16" controlDeltaX="18" controlDeltaY="-9" numBits="4" />
+          <item type="StraightEdgeRecord" deltaX="63" deltaY="108" generalLineFlag="true" numBits="6" vertLineFlag="false" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="-16" anchorDeltaY="11" controlDeltaX="8" controlDeltaY="17" numBits="4" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="-11" anchorDeltaY="-14" controlDeltaX="-17" controlDeltaY="7" numBits="4" />
+          <item type="StraightEdgeRecord" deltaX="-62" deltaY="-108" generalLineFlag="true" numBits="6" vertLineFlag="false" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="15" anchorDeltaY="-10" controlDeltaX="-8" controlDeltaY="-18" numBits="4" />
+          <item type="EndShapeRecord" endOfShape="0" />
+        </shapeRecords>
+      </shapes>
+    </item>
+    <item type="DefineSpriteTag" forceWriteAsLong="true" frameCount="1" hasEndTag="true" spriteId="6">
+      <subTags>
+        <item type="PlaceObject2Tag" characterId="5" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="false" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="0" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="0" translateY="0" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+      </subTags>
+    </item>
+    <item type="DefineShapeTag" forceWriteAsLong="true" shapeId="7">
+      <shapeBounds type="RECT" Xmax="21" Xmin="-21" Ymax="84" Ymin="-83" nbits="8" />
+      <shapes type="SHAPEWITHSTYLE" numFillBits="1" numLineBits="0">
+        <fillStyles type="FILLSTYLEARRAY">
+          <fillStyles>
+            <item type="FILLSTYLE" bitmapId="0" fillStyleType="0">
+              <color type="RGB" blue="128" green="128" red="128" />
+            </item>
+          </fillStyles>
+        </fillStyles>
+        <lineStyles type="LINESTYLEARRAY">
+          <lineStyles />
+          <lineStyles2 />
+        </lineStyles>
+        <shapeRecords>
+          <item type="StyleChangeRecord" fillStyle0="0" fillStyle1="1" lineStyle="0" moveBits="7" moveDeltaX="21" moveDeltaY="-62" numFillBits="0" numLineBits="0" stateFillStyle0="false" stateFillStyle1="true" stateLineStyle="false" stateMoveTo="true" stateNewStyles="false" />
+          <item type="StraightEdgeRecord" deltaX="0" deltaY="125" generalLineFlag="false" numBits="6" vertLineFlag="true" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="-19" anchorDeltaY="2" controlDeltaX="-2" controlDeltaY="19" numBits="4" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="-2" anchorDeltaY="-19" controlDeltaX="-19" controlDeltaY="-2" numBits="4" />
+          <item type="StraightEdgeRecord" deltaX="0" deltaY="-125" generalLineFlag="false" numBits="6" vertLineFlag="true" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="19" anchorDeltaY="-2" controlDeltaX="2" controlDeltaY="-19" numBits="4" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="2" anchorDeltaY="19" controlDeltaX="19" controlDeltaY="2" numBits="4" />
+          <item type="EndShapeRecord" endOfShape="0" />
+        </shapeRecords>
+      </shapes>
+    </item>
+    <item type="DefineSpriteTag" forceWriteAsLong="true" frameCount="1" hasEndTag="true" spriteId="8">
+      <subTags>
+        <item type="PlaceObject2Tag" characterId="7" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="false" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="0" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="0" translateY="0" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+      </subTags>
+    </item>
+    <item type="DefineShapeTag" forceWriteAsLong="true" shapeId="9">
+      <shapeBounds type="RECT" Xmax="52" Xmin="-52" Ymax="74" Ymin="-74" nbits="8" />
+      <shapes type="SHAPEWITHSTYLE" numFillBits="1" numLineBits="0">
+        <fillStyles type="FILLSTYLEARRAY">
+          <fillStyles>
+            <item type="FILLSTYLE" bitmapId="0" fillStyleType="0">
+              <color type="RGB" blue="128" green="128" red="128" />
+            </item>
+          </fillStyles>
+        </fillStyles>
+        <lineStyles type="LINESTYLEARRAY">
+          <lineStyles />
+          <lineStyles2 />
+        </lineStyles>
+        <shapeRecords>
+          <item type="StyleChangeRecord" fillStyle0="0" fillStyle1="1" lineStyle="0" moveBits="7" moveDeltaX="49" moveDeltaY="-43" numFillBits="0" numLineBits="0" stateFillStyle0="false" stateFillStyle1="true" stateLineStyle="false" stateMoveTo="true" stateNewStyles="false" />
+          <item type="StraightEdgeRecord" deltaX="-62" deltaY="108" generalLineFlag="true" numBits="6" vertLineFlag="false" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="-17" anchorDeltaY="-7" controlDeltaX="-11" controlDeltaY="14" numBits="4" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="8" anchorDeltaY="-17" controlDeltaX="-16" controlDeltaY="-11" numBits="4" />
+          <item type="StraightEdgeRecord" deltaX="63" deltaY="-108" generalLineFlag="true" numBits="6" vertLineFlag="false" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="18" anchorDeltaY="9" controlDeltaX="10" controlDeltaY="-16" numBits="4" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="-8" anchorDeltaY="18" controlDeltaX="15" controlDeltaY="10" numBits="4" />
+          <item type="EndShapeRecord" endOfShape="0" />
+        </shapeRecords>
+      </shapes>
+    </item>
+    <item type="DefineSpriteTag" forceWriteAsLong="true" frameCount="1" hasEndTag="true" spriteId="10">
+      <subTags>
+        <item type="PlaceObject2Tag" characterId="9" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="false" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="0" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="0" translateY="0" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+      </subTags>
+    </item>
+    <item type="DefineShapeTag" forceWriteAsLong="true" shapeId="11">
+      <shapeBounds type="RECT" Xmax="74" Xmin="-74" Ymax="52" Ymin="-52" nbits="8" />
+      <shapes type="SHAPEWITHSTYLE" numFillBits="1" numLineBits="0">
+        <fillStyles type="FILLSTYLEARRAY">
+          <fillStyles>
+            <item type="FILLSTYLE" bitmapId="0" fillStyleType="0">
+              <color type="RGB" blue="128" green="128" red="128" />
+            </item>
+          </fillStyles>
+        </fillStyles>
+        <lineStyles type="LINESTYLEARRAY">
+          <lineStyles />
+          <lineStyles2 />
+        </lineStyles>
+        <shapeRecords>
+          <item type="StyleChangeRecord" fillStyle0="0" fillStyle1="1" lineStyle="0" moveBits="8" moveDeltaX="71" moveDeltaY="-42" numFillBits="0" numLineBits="0" stateFillStyle0="false" stateFillStyle1="true" stateLineStyle="false" stateMoveTo="true" stateNewStyles="false" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="-16" anchorDeltaY="10" controlDeltaX="9" controlDeltaY="18" numBits="4" />
+          <item type="StraightEdgeRecord" deltaX="-108" deltaY="63" generalLineFlag="true" numBits="6" vertLineFlag="false" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="-11" anchorDeltaY="-16" controlDeltaX="-17" controlDeltaY="8" numBits="4" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="14" anchorDeltaY="-11" controlDeltaX="-7" controlDeltaY="-17" numBits="4" />
+          <item type="StraightEdgeRecord" deltaX="108" deltaY="-62" generalLineFlag="true" numBits="6" vertLineFlag="false" />
+          <item type="CurvedEdgeRecord" anchorDeltaX="10" anchorDeltaY="15" controlDeltaX="18" controlDeltaY="-8" numBits="4" />
+          <item type="EndShapeRecord" endOfShape="0" />
+        </shapeRecords>
+      </shapes>
+    </item>
+    <item type="DefineSpriteTag" forceWriteAsLong="true" frameCount="1" hasEndTag="true" spriteId="12">
+      <subTags>
+        <item type="PlaceObject2Tag" characterId="11" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="false" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="0" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="0" translateY="0" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+      </subTags>
+    </item>
+    <item type="DefineSpriteTag" forceWriteAsLong="true" frameCount="1" hasEndTag="true" spriteId="13">
+      <subTags>
+        <item type="PlaceObject2Tag" characterId="1" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="false" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="0" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="0" translateY="0" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+      </subTags>
+    </item>
+    <item type="DefineSpriteTag" forceWriteAsLong="true" frameCount="1" hasEndTag="true" spriteId="14">
+      <subTags>
+        <item type="PlaceObject2Tag" characterId="3" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="false" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="0" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="0" translateY="0" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+      </subTags>
+    </item>
+    <item type="DefineSpriteTag" forceWriteAsLong="true" frameCount="1" hasEndTag="true" spriteId="15">
+      <subTags>
+        <item type="PlaceObject2Tag" characterId="5" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="false" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="0" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="0" translateY="0" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+      </subTags>
+    </item>
+    <item type="DefineSpriteTag" forceWriteAsLong="true" frameCount="1" hasEndTag="true" spriteId="16">
+      <subTags>
+        <item type="PlaceObject2Tag" characterId="7" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="false" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="0" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="0" translateY="0" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+      </subTags>
+    </item>
+    <item type="DefineSpriteTag" forceWriteAsLong="true" frameCount="1" hasEndTag="true" spriteId="17">
+      <subTags>
+        <item type="PlaceObject2Tag" characterId="9" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="false" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="0" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="0" translateY="0" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+      </subTags>
+    </item>
+    <item type="DefineSpriteTag" forceWriteAsLong="true" frameCount="1" hasEndTag="true" spriteId="18">
+      <subTags>
+        <item type="PlaceObject2Tag" characterId="11" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="false" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="0" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="0" translateY="0" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+      </subTags>
+    </item>
+    <item type="DefineSpriteTag" forceWriteAsLong="true" frameCount="24" hasEndTag="true" spriteId="19">
+      <subTags>
+        <item type="PlaceObject2Tag" characterId="2" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="false" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="9" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="-250" translateY="0" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="4" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="9" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="-216" translateY="-124" />
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="0" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="6" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="9" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="-125" translateY="-216" />
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="33" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="8" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="9" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="0" translateY="-250" />
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="56" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="10" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="9" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="125" translateY="-216" />
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="77" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="12" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="9" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="216" translateY="-125" />
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="100" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="13" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="9" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="249" translateY="0" />
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="123" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="14" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="9" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="216" translateY="125" />
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="146" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="15" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="9" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="125" translateY="216" />
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="166" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="16" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="9" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="0" translateY="249" />
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="189" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="17" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="9" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="-125" translateY="216" />
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="210" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="18" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="true" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="true" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="false" ratio="0">
+          <matrix type="MATRIX" hasRotate="false" hasScale="false" nRotateBits="0" nScaleBits="0" nTranslateBits="9" rotateSkew0="0.0" rotateSkew1="0.0" scaleX="0.0" scaleY="0.0" translateX="-216" translateY="125" />
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="233" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="245" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="22" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="45" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="66" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="89" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="112" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="135" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="155" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="178" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="199" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="222" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="234" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="256" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="false" nbits="1" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="11" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="34" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="55" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="78" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="101" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="124" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="144" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="167" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="188" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="211" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="223" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="245" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="0" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="22" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="44" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="67" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="89" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="112" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="133" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="156" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="177" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="200" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="211" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="234" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="256" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="false" nbits="1" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="11" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="33" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="56" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="78" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="101" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="122" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="145" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="166" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="189" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="200" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="223" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="245" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="0" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="22" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="44" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="67" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="90" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="111" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="133" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="155" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="178" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="189" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="212" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="234" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="256" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="false" nbits="1" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="11" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="33" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="56" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="79" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="100" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="122" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="144" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="166" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="178" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="201" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="223" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="245" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="0" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="22" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="45" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="67" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="89" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="111" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="133" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="155" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="167" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="189" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="211" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="234" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="256" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="false" nbits="1" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="11" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="34" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="56" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="77" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="100" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="122" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="144" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="156" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="178" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="200" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="223" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="245" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="0" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="22" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="45" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="66" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="89" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="111" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="133" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="145" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="167" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="189" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="212" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="234" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="256" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="false" nbits="1" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="11" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="34" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="55" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="78" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="99" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="122" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="134" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="156" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="178" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="200" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="223" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="245" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="0" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="22" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="44" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="67" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="88" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="111" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="122" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="145" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="167" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="189" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="212" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="234" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="256" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="false" nbits="1" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="11" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="33" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="56" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="77" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="100" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="111" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="134" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="156" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="178" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="201" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="222" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="245" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="0" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="22" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="44" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="66" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="89" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="100" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="123" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="144" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="167" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="190" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="211" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="234" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="256" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="false" nbits="1" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="11" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="33" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="55" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="78" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="89" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="112" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="133" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="156" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="179" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="200" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="222" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="245" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="0" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="22" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="44" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="67" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="78" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="101" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="122" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="145" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="167" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="189" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="211" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="234" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="256" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="false" nbits="1" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="11" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="33" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="55" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="67" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="90" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="111" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="134" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="156" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="177" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="200" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="223" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="245" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="0" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="22" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="44" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="56" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="78" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="100" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="123" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="145" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="166" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="189" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="212" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="234" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="256" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="false" nbits="1" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="11" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="33" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="45" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="67" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="89" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="111" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="134" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="155" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="178" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="200" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="223" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="245" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="0" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="22" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="33" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="56" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="77" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="100" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="123" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="144" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="167" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="189" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="212" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="234" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="256" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="false" nbits="1" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="11" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="22" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="45" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="66" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="89" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="112" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="132" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="155" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="178" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="201" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="222" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="245" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="0" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="11" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="34" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="55" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="78" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="101" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="121" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="144" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="167" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="190" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="211" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="234" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="256" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="false" nbits="1" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="1" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="0" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="3" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="23" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="5" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="44" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="7" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="67" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="9" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="90" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="11" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="110" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="13" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="133" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="15" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="156" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="17" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="179" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="19" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="200" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="21" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="223" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="PlaceObject2Tag" characterId="0" clipDepth="0" depth="23" forceWriteAsLong="false" placeFlagHasCharacter="false" placeFlagHasClipActions="false" placeFlagHasClipDepth="false" placeFlagHasColorTransform="true" placeFlagHasMatrix="false" placeFlagHasName="false" placeFlagHasRatio="false" placeFlagMove="true" ratio="0">
+          <colorTransform type="CXFORMWITHALPHA" alphaAddTerm="0" alphaMultTerm="246" blueAddTerm="0" blueMultTerm="256" greenAddTerm="0" greenMultTerm="256" hasAddTerms="false" hasMultTerms="true" nbits="10" redAddTerm="0" redMultTerm="256" />
+        </item>
+        <item type="ShowFrameTag" forceWriteAsLong="false" />
+      </subTags>
+    </item>
+    <item type="ExportAssetsTag" forceWriteAsLong="true">
+      <tags>
+        <item>19</item>
+      </tags>
+      <names>
+        <item>ORM_LoadSpinner</item>
+      </names>
+    </item>
+    <item type="ShowFrameTag" forceWriteAsLong="false" />
+  </tags>
+</swf>

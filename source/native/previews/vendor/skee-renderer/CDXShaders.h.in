@@ -1,0 +1,5 @@
+#pragma once
+namespace openrm::cdx {
+inline constexpr char vertexSource[]=R"CDXSHADER(@ORM_CDX_VERTEX_SOURCE@)CDXSHADER";
+inline constexpr char pixelSource[]=R"CDXSHADER(@ORM_CDX_PIXEL_SOURCE@)CDXSHADER";
+}
