@@ -62,6 +62,32 @@ class openracemenu.Presets
         this.menu.showList(title,rows,this,"noop","");
     }
     function noop(){}
+    function normalize(path){return path.split("\\").join("/");}
+    function parentPath(path){return path.substr(0,path.lastIndexOf("/"));}
+    // File picker for other tabs: folders first, starting at and never leaving base.
+    // The picked file goes to scope[method].
+    function chooseFile(title,base,patterns,scope,method)
+    {
+        this.browserBase=base;this.browserPath=base;this.patterns=patterns;this.fileScope=scope;this.fileMethod=method;
+        this.listFiles(title);
+    }
+    function listFiles(title)
+    {
+        var found=this.bridge.nativeCall("GetExternalFiles",[this.browserPath,this.patterns]);if(found==undefined)found=[];
+        found.sortOn("name",Array.CASEINSENSITIVE);
+        var folders=[];var rows=[];
+        for(var i=0;i<found.length;i++){var f=found[i];if(f.name=="."||f.name=="..")continue;
+            var row={name:f.name,display:f.directory?"Folder":Math.ceil(f.size/1024)+" KB",path:f.path,directory:f.directory,title:title};
+            if(f.directory)folders.push(row);else rows.push(row);}
+        rows=folders.concat(rows);
+        if(this.browserPath!=this.browserBase)rows.unshift({name:"Parent folder",path:this.parentPath(this.browserPath),directory:true,title:title});
+        this.menu.showList(title,rows,this,"pickFile",this.browserPath);
+    }
+    function pickFile(file)
+    {
+        if(file.directory){this.browserPath=this.normalize(file.path);this.listFiles(file.title);return;}
+        this.menu.closeDialog(true);this.fileScope[this.fileMethod](file);
+    }
     function saveNamed(name)
     {
         if(!this.validName(name)){this.menu.status("Use a filename without path separators");return;}
