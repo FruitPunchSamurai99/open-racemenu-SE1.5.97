@@ -10,8 +10,8 @@ class openrm.PresetBrowser
     function text(field,value){field.textAutoSize="shrink";this.write(field,value);}
     // Columns take the width of their text. A hidden column is 0 wide: "shrink" would fit the text to that.
     function column(field,value){field.textAutoSize="none";this.write(field,value);}
-    function write(field,value){if(value==undefined)value="";// Skyrim translator lookup of "$<text>"; English stays when no entry exists.
-        value=String(value);if(field.SetText==undefined&&value!=""&&value.charAt(0)!="$"&&value.indexOf("\n")<0&&isNaN(Number(value))){var key=value=="Name"||value=="Off"||value=="Options"||value=="Race"||value=="Weight"||value=="Ready Weapon"||value=="Shout"?"ORM_"+value:value;field.text="$"+key;if(field.text!="$"+key&&String(field.text).charAt(0)!="$")return;}if(field.SetText!=undefined)field.SetText(String(value==undefined?"":value));else field.text=String(value==undefined?"":value);}
+    function write(field,value){if(value==undefined)value="";// Skyrim translator lookup of "$ORM_<text>"; English stays when no entry exists.
+        value=String(value);if(field.SetText==undefined&&value!=""&&value.charAt(0)!="$"&&value.indexOf("\n")<0&&isNaN(Number(value))){var key="$ORM_"+value;field.text=key;if(field.text!=key&&String(field.text).charAt(0)!="$")return;}if(field.SetText!=undefined)field.SetText(String(value==undefined?"":value));else field.text=String(value==undefined?"":value);}
     function bind(clip,label,method,data)
     {
         clip.label._width=clip._width-16;

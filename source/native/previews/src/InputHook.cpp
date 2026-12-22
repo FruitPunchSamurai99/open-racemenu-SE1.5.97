@@ -69,8 +69,9 @@ namespace openrm::input
 						return false;
 					}
 					// clears the game's drag flag
-				} else if (a_event->GetEventType() == RE::INPUT_EVENT_TYPE::kMouseMove && capture.Move(overUI)) {
-					return false;
+				} else if (a_event->GetEventType() == RE::INPUT_EVENT_TYPE::kMouseMove) {
+					// the game drops mouse moves while a gamepad is enabled, which stops turning the character
+					return !capture.Move(overUI);
 				}
 				return accepted;
 			}

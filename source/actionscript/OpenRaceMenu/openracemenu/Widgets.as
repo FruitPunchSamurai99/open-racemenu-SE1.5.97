@@ -4,20 +4,18 @@ class openracemenu.Widgets
     // Opacity of disabled rows, sampled from the authored disabledLook.
     static var disabledAlpha=35;static var diamondSwatches=false;
     // Localisation through Skyrim's own Scaleform translator, as RaceMenu and
-    // SkyUI do: "$<English text>" is looked up in interface/translations/*_<lang>.txt
+    // SkyUI do: "$ORM_<English text>" is looked up in interface/translations/*_<lang>.txt
     // (SKSE loads every such file). Without an entry the English text is kept.
     // The lookup uses an authored text field (the target, or the registered
     // status field) within the same frame; no display object is created.
-    // Skyrim matches translation keys case-insensitively and its own file wins: these words
-    // would come out as "OPTIONS", "NAME", "Ready/Sheathe" ... so OpenRaceMenu uses $ORM_ keys.
-    static function key(value){return value=="Name"||value=="Off"||value=="Options"||value=="Race"||value=="Weight"||value=="Ready Weapon"||value=="Shout"?"ORM_"+value:value;}
+    // The ORM_ prefix keeps the entries of Skyrim and other mods for the same words out.
     static function tr(value,probe)
     {
         if(typeof value!="string"||value==""||value.charAt(0)=="$"||!isNaN(Number(value))||value.indexOf("\n")>=0||value.indexOf("\r")>=0)return value;
         if(openracemenu.Widgets.translations==undefined)openracemenu.Widgets.translations={};
         var cached=openracemenu.Widgets.translations[value];if(cached!=undefined)return cached;
         var field=probe!=undefined?probe:openracemenu.Widgets.translator;if(field==undefined)return value;
-        var previous=field.text;field.text="$"+openracemenu.Widgets.key(value);var out=field.text;
+        var previous=field.text;field.text="$ORM_"+value;var out=field.text;
         if(probe==undefined)field.text=previous;
         // No entry: the field echoes the key (a single-line field may also alter it), so anything still starting with "$" is untranslated.
         var result=out==undefined||out==""||out.charAt(0)=="$"?value:out;

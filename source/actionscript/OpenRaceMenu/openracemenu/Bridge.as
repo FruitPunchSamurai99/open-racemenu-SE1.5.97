@@ -152,16 +152,16 @@ class openracemenu.Bridge
         if(scan==67&&this.mappedKey("Quickload")<0)return "Quickload";
         return undefined;
     }
-    // The controller layout (SKSE gamepad codes): A Activate / Accept, B Cancel, L3 Done (the
-    // game itself opens Done on L3), X Sprint (zoom, secondary; Sneak in Presets), Y Jump,
+    // The controller layout (SKSE gamepad codes): A Activate / Accept, B Cancel, X Done (the
+    // game itself opens Done on X), L3 Sprint (zoom, secondary; Sneak in Presets), Y Jump,
     // Back Wait, D-pad directions. The right stick click (R3, Toggle POV) is not used.
     // LB / RB / LT / RT are fixed elsewhere (fixedPad); Shout and Quicksave / Quickload
     // have no button.
     static function padKey(control)
     {
         if(control=="Activate"||control=="Accept")return 276;if(control=="Cancel")return 277;
-        if(control=="Ready Weapon")return 272;if(control=="Jump")return 279;if(control=="Wait")return 271;
-        if(control=="Sprint"||control=="Sneak")return 278;
+        if(control=="Ready Weapon")return 278;if(control=="Jump")return 279;if(control=="Wait")return 271;
+        if(control=="Sprint"||control=="Sneak")return 272;
         if(control=="Up")return 266;if(control=="Down")return 267;if(control=="Left")return 268;if(control=="Right")return 269;
         return -1;
     }
@@ -178,7 +178,7 @@ class openracemenu.Bridge
         if(scan==274)return "L1";if(scan==275)return "R1";if(scan==280)return "L2";if(scan==281)return "R2";
         return undefined;
     }
-    // Controls for a bottom-bar hint: the game's binding, or L3 where Sprint was displaced.
+    // Controls for a bottom-bar hint: the game's binding, or the fixed controller button.
     function hintControl(name)
     {
         if(this.gamepad)return {keyCode:openracemenu.Bridge.padKey(name)};

@@ -155,8 +155,11 @@ class openracemenu.Menu
     }
     function setPlatform(value,switchPS3)
     {
+        var switched=this.bridge.gamepad!=(value!=0);
         this.platform=value;this.ps3=switchPS3;this.bridge.gamepad=value!=0;this.bridge.mappedKeys=undefined;
         if(!this.ready)return;
+        // The controller switches secondary on, the keyboard holds it: neither may leave it on for the other.
+        if(switched)this.camera.secondaryKey(false);
         this.ui.bottom.setPlatform(this.platform,this.ps3);this.textEntry.setPlatform();this.bottomHints();
     }
     // The bottom bar stays above the full-height part / preset browsers. In Skyrim it is the
@@ -364,7 +367,7 @@ class openracemenu.Menu
         this.ui.settings.searchHint._visible=this.mode==0&&this.ui.settings.search.text=="";
         this.ui.settings.searchArt._visible=this.mode==0;this.ui.settings.filterButton._visible=this.mode==0;this.closeSettingsMenu();this.ui.settings.sectionBack._visible=false;
         if(this.mode==3&&!this.sculpt.enter()){var reason=this.ui.status.text;this.mode=0;this.setMode(0);this.status(reason);return;}
-        if(this.mode==1){this.presets.browse();this.presetBrowser.open();}if(this.mode==2)this.camera.enter();
+        if(this.mode==1){this.presets.browse();this.presetBrowser.open();}if(this.mode==2){this.camera.secondary=false;this.camera.enter();}
         // Apprentice: its lists (and translated names) even if its InitData came before this movie was ready.
         if(_global.LAM!=undefined)this.apprentice.init();
         this.bottomHints();this.refresh();
@@ -963,14 +966,14 @@ class openracemenu.Menu
         var editing=this.editingText();
         if(details.value=="keyUp"){
             delete this.heldKeys[code];
-            if(control=="Sprint"){this.sculpt.secondary(false);this.camera.secondaryKey(false);}
+            if(control=="Sprint"){this.sculpt.secondary(false);if(this.platform==0)this.camera.secondaryKey(false);}
             // Home / End set a slider to its minimum / maximum on release.
             if(!editing&&this.modal==undefined&&this.mode==0&&this.focusPanel==0&&!this.leftList.active()&&(details.navEquivalent==gfx.ui.NavigationCode.HOME||details.navEquivalent==gfx.ui.NavigationCode.END)){
                 var edge=this.activeSlider;if(edge!=undefined&&edge.step!=undefined&&!this.model.isChoice())this.changeSlider(edge,details.navEquivalent==gfx.ui.NavigationCode.HOME?edge.min:edge.max);return true;
             }
             if(code==70&&this.searchShortcut){this.searchShortcut=false;this.focusSearch();return true;}
         }
-        // Controller: L3 is Done, and the game opens its Done dialog on L3 by itself; a
+        // Controller: X is Done, and the game opens its Done dialog on X by itself; a
         // second request from here would open it twice.
         if(this.platform!=0&&control=="Ready Weapon")return true;
         // The part browser keeps its shown part and Done follows, like everywhere else.
@@ -1118,7 +1121,7 @@ class openracemenu.Menu
             return false;
         }
         if(this.mode==1){
-            if(this.platform!=0&&control=="Sprint")control="Sneak"; // X: list options in Presets
+            if(this.platform!=0&&control=="Sprint")control="Sneak"; // L3: list options in Presets
             var options=this.presetBrowser.view;
             if(options!=undefined&&options.settingsOpen()){
                 var N1=gfx.ui.NavigationCode;

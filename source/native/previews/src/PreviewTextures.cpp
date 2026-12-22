@@ -14,6 +14,7 @@ namespace openrm
 	{
 		constexpr std::uint32_t LOOKUP_BATCH_LIMIT = 4;
 		constexpr double        THUMBNAIL_PROTOCOL_VERSION = 4;
+		constexpr DWORD         LOADING_TIMEOUT_MS = 60'000;
 
 		std::uint32_t session_seed()
 		{
@@ -117,7 +118,13 @@ namespace openrm
 
 	void PreviewTextures::StartWorker() const
 	{
-		std::thread([cache = thumbnails] {
+		// other plugins still read archives on this thread and may release our streams, it ends after loading
+		const auto loading = ::OpenThread(SYNCHRONIZE, FALSE, ::GetCurrentThreadId());
+		std::thread([cache = thumbnails, loading] {
+			if (loading) {
+				::WaitForSingleObject(loading, LOADING_TIMEOUT_MS);
+				::CloseHandle(loading);
+			}
 			SetThreadPriority(GetCurrentThread(), THREAD_PRIORITY_BELOW_NORMAL);
 			SKSE::log::info("{}", StartupCache::Describe(cache->Run(game::LoadAsset)));
 		}).detach();

@@ -6,8 +6,8 @@ class openrm.Details
     // Authored card grid: cards per row, rows on screen.
     var columns;var lines;
     function Details(movie){this.root=movie;this.ui=this.root.view;this.loaders=[];}
-    function text(field,value){field.textAutoSize="shrink";value=String(value==undefined?"":value);// Skyrim translator lookup of "$<text>"; English stays when no entry exists.
-        value=String(value);if(field.SetText==undefined&&value!=""&&value.charAt(0)!="$"&&value.indexOf("\n")<0&&isNaN(Number(value))){var key=value=="Name"||value=="Off"||value=="Options"||value=="Race"||value=="Weight"||value=="Ready Weapon"||value=="Shout"?"ORM_"+value:value;field.text="$"+key;if(field.text!="$"+key&&String(field.text).charAt(0)!="$")return;}if(field.SetText!=undefined)field.SetText(value);else field.text=value;}
+    function text(field,value){field.textAutoSize="shrink";value=String(value==undefined?"":value);// Skyrim translator lookup of "$ORM_<text>"; English stays when no entry exists.
+        value=String(value);if(field.SetText==undefined&&value!=""&&value.charAt(0)!="$"&&value.indexOf("\n")<0&&isNaN(Number(value))){var key="$ORM_"+value;field.text=key;if(field.text!=key&&String(field.text).charAt(0)!="$")return;}if(field.SetText!=undefined)field.SetText(value);else field.text=value;}
     function bind(clip,label,method,data){this.text(clip.label,label);var indicator=clip.selection.indicator;if(indicator!=undefined){indicator._width=clip.label.textWidth+25;indicator._x=clip.label._x+clip.label._width/2;}clip.owner=this;clip.method=method;clip.data=data;clip.chosen=false;clip.useHandCursor=false;clip.onRelease=function(){this.owner[this.method](this.data);};clip.onRollOver=function(){this.gotoAndStop("Selected");};clip.onRollOut=function(){this.gotoAndStop(this.chosen?"Selected":"Default");};}
     function initialize(options,host)
     {

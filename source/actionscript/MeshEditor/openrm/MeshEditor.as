@@ -27,8 +27,8 @@ class openrm.MeshEditor
         input.onReleaseAux=input.onReleaseOutsideAux=function(){this.controller.release();};
         if(this.owner!=undefined)this.connect();
     }
-    function text(field,value){field.textAutoSize="shrink";// Skyrim translator lookup of "$<text>"; English stays when no entry exists.
-        value=String(value);if(field.SetText==undefined&&value!=""&&value.charAt(0)!="$"&&value.indexOf("\n")<0&&isNaN(Number(value))){var key=value=="Name"||value=="Off"||value=="Options"||value=="Race"||value=="Weight"||value=="Ready Weapon"||value=="Shout"?"ORM_"+value:value;field.text="$"+key;if(field.text!="$"+key&&String(field.text).charAt(0)!="$")return;}if(field.SetText!=undefined)field.SetText(String(value));else field.text=String(value);}
+    function text(field,value){field.textAutoSize="shrink";// Skyrim translator lookup of "$ORM_<text>"; English stays when no entry exists.
+        value=String(value);if(field.SetText==undefined&&value!=""&&value.charAt(0)!="$"&&value.indexOf("\n")<0&&isNaN(Number(value))){var key="$ORM_"+value;field.text=key;if(field.text!=key&&String(field.text).charAt(0)!="$")return;}if(field.SetText!=undefined)field.SetText(String(value));else field.text=String(value);}
     function button(clip,label,action)
     {
         this.text(clip.label,label);clip.controller=this;clip.action=action;

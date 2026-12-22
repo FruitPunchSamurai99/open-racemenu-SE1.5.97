@@ -36,6 +36,20 @@ float4 PS(float4 p:SV_POSITION):SV_TARGET {float4 c=source.Load(int3(p.xy,0));re
 			ComPtr<IUnknown> right;
 			return SUCCEEDED(a_left->QueryInterface(IID_PPV_ARGS(&left))) && SUCCEEDED(a_right->QueryInterface(IID_PPV_ARGS(&right))) && left == right;
 		}
+
+		ComPtr<ID3D11DeviceContext> create_deferred(ID3D11Device* a_device)
+		{
+			ComPtr<ID3D11DeviceContext> context;
+			Checked(a_device->CreateDeferredContext(0, &context), "Create private Sculpt context");
+			return context;
+		}
+
+		ComPtr<ID3D11Device> owner_of(ID3D11DeviceContext* a_context)
+		{
+			ComPtr<ID3D11Device> device;
+			a_context->GetDevice(&device);
+			return device;
+		}
 	}
 
 	bool SculptView::Valid() const
@@ -47,11 +61,12 @@ float4 PS(float4 p:SV_POSITION):SV_TARGET {float4 c=source.Load(int3(p.xy,0));re
 
 	struct SculptPreview::State
 	{
-		explicit State(ID3D11Device* a_d) : device(a_d), scene(a_d) {}
+		// ENB wraps the shaders of the game's device but not deferred contexts, which crash on them
+		explicit State(ID3D11Device* a_device) : deferred(create_deferred(a_device)), device(owner_of(deferred.Get())), scene(device.Get()) {}
 
 		// members
-		ComPtr<ID3D11Device>             device;
 		ComPtr<ID3D11DeviceContext>      deferred;
+		ComPtr<ID3D11Device>             device;
 		ComPtr<ID3D11Texture2D>          target;
 		ComPtr<ID3D11Texture2D>          depth;
 		ComPtr<ID3D11Texture2D>          resolved;
@@ -122,7 +137,7 @@ float4 PS(float4 p:SV_POSITION):SV_TARGET {float4 c=source.Load(int3(p.xy,0));re
 					s.hasHead = true;
 				}
 			}
-			s.scene.AddMesh(a_device, mesh);
+			s.scene.AddMesh(s.device.Get(), mesh);
 		}
 		s.radius = std::max({ s.high.x - s.low.x, s.high.y - s.low.y, s.high.z - s.low.z }) * 0.5f;
 		if (!std::isfinite(s.radius) || s.radius < 0.0001f || s.radius > 10000) {
@@ -133,28 +148,27 @@ float4 PS(float4 p:SV_POSITION):SV_TARGET {float4 c=source.Load(int3(p.xy,0));re
 			s.headHigh = s.high;
 			s.headLow.z = s.high.z - (s.high.z - s.low.z) * 0.22f;
 		}
-		Checked(a_device->CreateDeferredContext(0, &s.deferred), "Create private Sculpt context");
 		D3D11_TEXTURE2D_DESC td{};
 		td.Width = PREVIEW_WIDTH;
 		td.Height = PREVIEW_HEIGHT;
 		td.MipLevels = td.ArraySize = td.SampleDesc.Count = 1;
 		td.Format = DXGI_FORMAT_R8G8B8A8_UNORM;
 		td.BindFlags = D3D11_BIND_RENDER_TARGET | D3D11_BIND_SHADER_RESOURCE;
-		Checked(a_device->CreateTexture2D(&td, nullptr, &s.target), "Create private Sculpt target");
-		Checked(a_device->CreateRenderTargetView(s.target.Get(), nullptr, &s.rtv), "Create Sculpt target view");
-		Checked(a_device->CreateShaderResourceView(s.target.Get(), nullptr, &s.srv), "Create Sculpt source view");
+		Checked(s.device->CreateTexture2D(&td, nullptr, &s.target), "Create private Sculpt target");
+		Checked(s.device->CreateRenderTargetView(s.target.Get(), nullptr, &s.rtv), "Create Sculpt target view");
+		Checked(s.device->CreateShaderResourceView(s.target.Get(), nullptr, &s.srv), "Create Sculpt source view");
 		td.Format = DXGI_FORMAT_D24_UNORM_S8_UINT;
 		td.BindFlags = D3D11_BIND_DEPTH_STENCIL;
-		Checked(a_device->CreateTexture2D(&td, nullptr, &s.depth), "Create Sculpt depth");
-		Checked(a_device->CreateDepthStencilView(s.depth.Get(), nullptr, &s.dsv), "Create Sculpt depth view");
+		Checked(s.device->CreateTexture2D(&td, nullptr, &s.depth), "Create Sculpt depth");
+		Checked(s.device->CreateDepthStencilView(s.depth.Get(), nullptr, &s.dsv), "Create Sculpt depth view");
 		static const auto code = [](std::string_view a_source) {
 			std::array<ComPtr<ID3DBlob>, 2> compiled;
 			Checked(D3DCompile(a_source.data(), a_source.size(), "OpenRM/resolve", nullptr, nullptr, "VS", "vs_5_0", D3DCOMPILE_ENABLE_STRICTNESS, 0, &compiled[0], nullptr), "Compile preview resolve VS");
 			Checked(D3DCompile(a_source.data(), a_source.size(), "OpenRM/resolve", nullptr, nullptr, "PS", "ps_5_0", D3DCOMPILE_ENABLE_STRICTNESS, 0, &compiled[1], nullptr), "Compile preview resolve PS");
 			return compiled;
 		}(RESOLVE_SHADER);
-		Checked(a_device->CreateVertexShader(code[0]->GetBufferPointer(), code[0]->GetBufferSize(), nullptr, &s.resolveVS), "Create preview resolve VS");
-		Checked(a_device->CreatePixelShader(code[1]->GetBufferPointer(), code[1]->GetBufferSize(), nullptr, &s.resolvePS), "Create preview resolve PS");
+		Checked(s.device->CreateVertexShader(code[0]->GetBufferPointer(), code[0]->GetBufferSize(), nullptr, &s.resolveVS), "Create preview resolve VS");
+		Checked(s.device->CreatePixelShader(code[1]->GetBufferPointer(), code[1]->GetBufferSize(), nullptr, &s.resolvePS), "Create preview resolve PS");
 	}
 
 	SculptPreview::~SculptPreview() = default;

@@ -1,19 +1,24 @@
 class openracemenu.Camera
 {
     var menu;var bridge;var position;var original;var rotation;var axes;var actorPosition;var yaw;var light;var zoomed;var selected;var offsets;var panOrigin;
-    var rate;var secondary;var vectors;
+    var rate;var secondary;var secondaryPressed;var vectors;
     function Camera(owner){this.menu=owner;this.bridge=owner.bridge;this.yaw=0;this.light=true;this.selected=0;this.rate=5;this.secondary=false;}
     // RaceMenu.onZoomClicked / onLightClicked: vanilla ZoomPC and RaceMenu's ToggleLight event.
     function toggleZoom(){this.zoomed=!this.zoomed;this.bridge.game("ZoomPC",[this.zoomed]);if(this.menu.mode==2)this.enter();}
     function toggleLight(){this.light=!this.light;this.bridge.event("RSM_ToggleLight","",this.light?1:0);if(this.menu.mode==2)this.render();}
     function secondaryKey(down){if(this.secondary==down)return;this.secondary=down;if(this.menu.mode==2){this.render();this.menu.bottomHints();}}
-    // Camera keys: Sprint held = secondary; arrows move the
+    // Camera keys: Sprint held = secondary (controller: each press switches); arrows move the
     // camera (primary) or rotate / dolly (secondary) by movementRate; Activate or
     // Enter raises the rate by 0.5, Tab lowers it (minimum 0.5). Press and hold.
     function handleKey(details,control)
     {
         var N=gfx.ui.NavigationCode;var nav=details.navEquivalent;var held=details.value=="keyDown"||details.value=="keyHold";
-        if(control=="Sprint"){this.secondaryKey(held);return true;}
+        if(control=="Sprint"){
+            // One press can arrive twice on a controller.
+            if(this.menu.platform==0)this.secondaryKey(held);
+            else if(details.value=="keyDown"&&!(getTimer()-this.secondaryPressed<150)){this.secondaryPressed=getTimer();this.secondaryKey(!this.secondary);}
+            return true;
+        }
         if(!held)return false;
         if(nav==N.ENTER||control=="Activate"){this.rate+=.5;this.render();return true;}
         // Keyboard Tab = rate -. The controller's B also arrives as Tab: it goes back to the
@@ -65,7 +70,7 @@ class openracemenu.Camera
         if(this.actorPosition!=undefined&&available){var dx=this.position.x-this.actorPosition.x;var dy=this.position.y-this.actorPosition.y;var dz=this.position.z-this.actorPosition.z;rows.push({name:"Distance to character",display:openracemenu.Widgets.number(Math.sqrt(dx*dx+dy*dy+dz*dz)),disabled:true});}
         // All 20 rows of the shared panel: the Sliders page may have filled the last ones.
         openracemenu.Widgets.list(this.menu.ui.settings,rows,0,20,this.selected,this,"choose");
-        this.menu.status((this.secondary?"Secondary: rotate / dolly":"Primary: move")+"   |   Rate "+this.rate+"   |   Arrows move   Sprint hold: secondary   Activate / Tab: rate");
+        this.menu.status((this.secondary?"Secondary: rotate / dolly":"Primary: move")+"   |   Rate "+this.rate+(this.menu.platform==0?"   |   Arrows move   Sprint hold: secondary   Activate / Tab: rate":""));
     }
     function hoverRow(clip,index){if(index>6)return false;this.selected=index;return true;}
     function choose(d)
