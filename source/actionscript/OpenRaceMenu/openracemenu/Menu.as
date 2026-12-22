@@ -821,9 +821,10 @@ class openracemenu.Menu
         var field=this.ui.status;var back=this.ui.statusBack;if(back==undefined)return;
         // The text ends at the right edge of its authored field; the frame's arrow end keeps
         // its authored distance to the text and the rest runs past the screen edge. Sculpt
-        // has a frame of its own (above Back to sliders).
-        var place=this.places[this.mode==3?"Sculpt":"Sliders"];var text=place.status;var frame=place.statusBack;var rise=this.bottomRise!=undefined?this.bottomRise:0;
-        field._x=text.x;field._y=text.y-rise;back._y=frame.y-rise;
+        // has a frame of its own (above Back to sliders); the text keeps its place in the frame,
+        // because Skyrim does not move the text field with the timeline.
+        var home=this.places.Sliders;var text=home.status;var frame=this.places[this.mode==3?"Sculpt":"Sliders"].statusBack;var rise=this.bottomRise!=undefined?this.bottomRise:0;
+        field._x=text.x;field._y=text.y+frame.y-home.statusBack.y-rise;back._y=frame.y-rise;
         back._visible=field.text!=""&&field.text!=undefined;
         if(back._visible)back._x=frame.x+text.w-Math.min(text.w,field.textWidth+6);
     }
