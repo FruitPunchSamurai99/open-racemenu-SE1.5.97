@@ -4,9 +4,28 @@
 #include <d3dcompiler.h>
 #include <format>
 #include <stdexcept>
+#include <string>
 
 namespace openrm
 {
+	namespace
+	{
+		// a d3d11.dll proxy in the game folder (ENB, ReShade) must not wrap the private device
+		PFN_D3D11_CREATE_DEVICE system_create_device()
+		{
+			static const auto create = []() -> PFN_D3D11_CREATE_DEVICE {
+				wchar_t    system[MAX_PATH]{};
+				const auto length = ::GetSystemDirectoryW(system, MAX_PATH);
+				if (length == 0 || length >= MAX_PATH) {
+					return nullptr;
+				}
+				const auto module = ::LoadLibraryW((std::wstring(system, length) + L"\\d3d11.dll").c_str());
+				return module ? reinterpret_cast<PFN_D3D11_CREATE_DEVICE>(::GetProcAddress(module, "D3D11CreateDevice")) : nullptr;
+			}();
+			return create ? create : &D3D11CreateDevice;
+		}
+	}
+
 	namespace detail
 	{
 		void check(HRESULT a_result)
@@ -19,8 +38,9 @@ namespace openrm
 
 	OffscreenRenderer::OffscreenRenderer(unsigned a_size, bool a_software)
 	{
+		const auto createDevice = system_create_device();
 		const auto create = [&](D3D_DRIVER_TYPE a_type) {
-			return D3D11CreateDevice(nullptr, a_type, nullptr, D3D11_CREATE_DEVICE_SINGLETHREADED, nullptr, 0, D3D11_SDK_VERSION, &device, nullptr, &context);
+			return createDevice(nullptr, a_type, nullptr, D3D11_CREATE_DEVICE_SINGLETHREADED, nullptr, 0, D3D11_SDK_VERSION, &device, nullptr, &context);
 		};
 		auto result = create(a_software ? D3D_DRIVER_TYPE_WARP : D3D_DRIVER_TYPE_HARDWARE);
 		if (FAILED(result) && !a_software) {
