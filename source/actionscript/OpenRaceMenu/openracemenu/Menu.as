@@ -5,7 +5,7 @@ class openracemenu.Menu
     var mouseListener; var inputDelegate; var heldKeys; var pending; var timer; var clipboard;
     var lightPressed; var activeSlider; var dragSlider; var dragTimer; var detailOffset;
     var bottomLoader; var focusPanel; var disposed; var finishKey;var detailBrowser;var presetBrowser;
-    var leftList;var searchShortcut;var announcedSliders;var announcedCategories;var readinessTimer;var pendingRace;var lastDiagnostic;
+    var leftList;var searchShortcut;var announcedSliders;var announcedCategories;var readinessTimer;var hairPending;var pendingRace;var lastDiagnostic;
     var confirmationToken;var confirmationTimer;var presetApplyKey;var adjustRepeat;var introDone;var introTimer;var apprentice;
     // Authored places (openrm.Layout): panels per mode, button row and bar, dialog kinds.
     var places;var wide;var hints;var barHome;var bottomShift;var dialogPlaces;var modalAlpha;
@@ -20,7 +20,7 @@ class openracemenu.Menu
         this.detailBrowser=new openracemenu.Details(this);
         this.presetBrowser=new openracemenu.PresetHost(this);
         this.mode=0;this.platform=0;this.nameEnabled=false;this.detailOffset=0;this.focusPanel=0;
-        this.initialized=false;this.announcedSliders=0;this.announcedCategories=0;this.pendingRace=false;
+        this.initialized=false;this.announcedSliders=0;this.announcedCategories=0;this.hairPending=false;this.pendingRace=false;
         this.heldKeys={};this.wide={left:0,right:0};
         this.confirmationToken=0;
         var callbacks=["SetCategoriesList","SetRaceList","SetOptionSliders","SetNameText","SetRaceText","ShowTextEntry","ShowTextEntryField","HideLoadingIcon","FadeOut","moveCategoriesUp"];
@@ -136,11 +136,17 @@ class openracemenu.Menu
         if(this.presets.sync!=undefined||this.presets.application.pending!=undefined){this.readinessTimer=setInterval(this,"announceSliders",500);return;}
         var event=this.initialized?"RSM_Reinitialized":"RSM_Initialized";
         // Advance before dispatch: Papyrus/host callbacks can be reentrant.
-        this.announcedSliders=this.model.generation;this.initialized=true;
+        this.announcedSliders=this.model.generation;if(!this.initialized)this.hairPending=true;this.initialized=true;
         this.bridge.event(event,"",0);
-        // RaceMenu's script sends the hair colour as 0 on open and only reads the real one
-        // after a hair colour change: ask for it, so the Hair Color swatch shows it.
-        this.bridge.event("RSM_SliderChange","ChangeHairColorPreset",0);
+    }
+    // RaceMenu's script sends the hair colour as 0 on open and only reads the real one after a
+    // hair colour change: ask for it, so the Hair Color swatch shows it. Skyrim resets a custom
+    // colour on open and the script restores it before it sends its own warpaints. Asking
+    // earlier makes the script keep the reset colour.
+    function requestHair(warpaints)
+    {
+        if(!this.hairPending||String(warpaints[0]).indexOf("$Male Warpaint 01;;")!=0)return;
+        this.hairPending=false;this.bridge.event("RSM_SliderChange","ChangeHairColorPreset",0);
     }
     function diagnostic(message)
     {
@@ -1242,7 +1248,7 @@ class openracemenu.Menu
     function trace(message){if(typeof this.bridge.api.Log=="function")this.bridge.api.Log("OpenRaceMenu: "+message);}
     function RSM_SetSliderParameters(){var update=this.model.parameters(openracemenu.Bridge.array(arguments));if(this.model.lastError!=undefined)this.diagnostic(this.model.lastError);else if(update)this.refresh();}
     function RSM_SetSliderParametersEx(){var update=this.model.parametersEx(openracemenu.Bridge.array(arguments));if(this.model.lastError!=undefined)this.diagnostic(this.model.lastError);else if(update)this.refresh();}
-    function RSM_AddWarpaints(){var args=openracemenu.Bridge.array(arguments);this.trace("RSM_AddWarpaints: "+args.length+" args, first '"+args[0]+"'");this.colors.addTextures(7,args);}
+    function RSM_AddWarpaints(){var args=openracemenu.Bridge.array(arguments);this.trace("RSM_AddWarpaints: "+args.length+" args, first '"+args[0]+"'");this.colors.addTextures(7,args);this.requestHair(args);}
     function RSM_AddBodyPaints(){this.colors.addTextures(256,openracemenu.Bridge.array(arguments));}
     function RSM_AddHandPaints(){this.colors.addTextures(257,openracemenu.Bridge.array(arguments));}
     function RSM_AddFeetPaints(){this.colors.addTextures(258,openracemenu.Bridge.array(arguments));}
