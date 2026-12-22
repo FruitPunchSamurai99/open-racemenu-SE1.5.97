@@ -8,7 +8,7 @@ class openracemenu.Menu
     var leftList;var searchShortcut;var announcedSliders;var announcedCategories;var readinessTimer;var pendingRace;var lastDiagnostic;
     var confirmationToken;var confirmationTimer;var presetApplyKey;var adjustRepeat;var introDone;var introTimer;var apprentice;
     // Authored places (openrm.Layout): panels per mode, button row and bar, dialog kinds.
-    var places;var hints;var barHome;var bottomShift;var dialogPlaces;var modalAlpha;
+    var places;var wide;var hints;var barHome;var bottomShift;var dialogPlaces;var modalAlpha;
     function Menu(movie)
     {
         this.root=movie;this.ui=this.root.RaceSexMenuBaseInstance.RaceSexPanelsInstance;
@@ -21,7 +21,7 @@ class openracemenu.Menu
         this.presetBrowser=new openracemenu.PresetHost(this);
         this.mode=0;this.platform=0;this.nameEnabled=false;this.detailOffset=0;this.focusPanel=0;
         this.initialized=false;this.announcedSliders=0;this.announcedCategories=0;this.pendingRace=false;
-        this.heldKeys={};
+        this.heldKeys={};this.wide={left:0,right:0};
         this.confirmationToken=0;
         var callbacks=["SetCategoriesList","SetRaceList","SetOptionSliders","SetNameText","SetRaceText","ShowTextEntry","ShowTextEntryField","HideLoadingIcon","FadeOut","moveCategoriesUp"];
         for(var i=0;i<callbacks.length;i++)this.bridge.callback(callbacks[i],this,callbacks[i]);
@@ -42,6 +42,7 @@ class openracemenu.Menu
         // Before anything is moved: where the SWF puts it.
         this.places=openrm.Layout.poses(this.ui,["Sliders","Camera","Sculpt"],["settings","status","statusBack"]);
         this.dialogPlaces=openrm.Layout.poses(this.ui.dialog,["List","Confirm","Input"],["background"]);
+        this.dock();
         this.hints=openrm.Layout.area(this.ui.hints);this.barHome=this.ui.bottom==undefined?672:this.ui.bottom._y;
         openracemenu.Widgets.disabledAlpha=openrm.Layout.look(this.ui.disabledLook);this.modalAlpha=openrm.Layout.look(this.ui.modalLook);
         // Lists scroll with SkyUI scrollbars; the 1 - 16 / N counters are gone.
@@ -83,6 +84,15 @@ class openracemenu.Menu
         this.initExtensions();
         // Open animation once the game has sent the sliders (at the latest after 0.4 s).
         if(this.model.sliders.length>0)this.introTimer=setInterval(this,"intro",50);else this.introTimer=setInterval(this,"intro",400);
+    }
+    // Wide screens: panels keep their authored distance to the real screen edges, as in SkyUI.
+    // Dialogs stay centred. Nothing moves on 16:9.
+    function dock()
+    {
+        this.wide=openrm.Layout.overhang(this.ui);
+        openrm.Layout.shift(this.ui,["navigation","settings","hints","detailHost"],-this.wide.left);
+        openrm.Layout.shift(this.ui,["modeTabs","details","colorPickerHost","identity","status","statusBack"],this.wide.right);
+        for(var mode in this.places){var place=this.places[mode];place.settings.x-=this.wide.left;place.status.x+=this.wide.right;place.statusBack.x+=this.wide.right;}
     }
     // SkyUI-style opening: the menu fades in, the side panels slide in from the left.
     function intro()
@@ -171,9 +181,7 @@ class openracemenu.Menu
     function fitBottom()
     {
         var bar=this.ui.bottom;if(bar==undefined)return;
-        var rect=Stage["visibleRect"];var left=0;var width=1280;
-        if(rect!=undefined&&rect.width>0){var a={x:rect.x,y:0};var b={x:rect.x+rect.width,y:0};bar._parent.globalToLocal(a);bar._parent.globalToLocal(b);left=Math.min(a.x,0);width=Math.max(b.x-left,1280);}
-        bar._x=left;bar._xscale=width/1280*100;
+        bar._x=-this.wide.left;bar._xscale=(1280+this.wide.left+this.wide.right)/1280*100;
         // Grow upwards for wrapped / larger rows; the art's bottom edge stays put (75 px high).
         var rise=this.bottomRise!=undefined?this.bottomRise:0;var top=this.barHome-rise;
         bar._y=top;bar._yscale=(75+rise)/75*100;

@@ -25,6 +25,19 @@ class openrm.Layout
         if(clip.ormLook==undefined)clip.ormLook=Math.round(clip._alpha);
         clip._visible=false;return clip.ormLook;
     }
+    // Visible width beyond the authored 1280 px on each side (21:9, 32:9). The clip has to
+    // start at the left edge of the authored stage.
+    static function overhang(clip)
+    {
+        var rect=Stage["visibleRect"];if(rect==undefined||!(rect.width>0))return {left:0,right:0};
+        var a={x:rect.x,y:0};var b={x:rect.x+rect.width,y:0};clip.globalToLocal(a);clip.globalToLocal(b);
+        return {left:Math.max(0,-a.x),right:Math.max(0,b.x-1280)};
+    }
+    // Moves instances and the places already read from them.
+    static function shift(clip,names,dx)
+    {
+        for(var i=0;i<names.length;i++){var o=clip[names[i]];if(o==undefined)continue;o._x+=dx;if(o.ormPlace!=undefined)o.ormPlace.x+=dx;}
+    }
     // {label:{child:place}}. Once a script moves a child its timeline no longer does, so
     // the poses are read when the movie starts.
     static function poses(clip,labels,children)

@@ -42,7 +42,14 @@ class openrm.MeshEditor
         else if(name=="close")this.owner.menu.setMode(0);
         else {this.owner.endGesture();this.owner.menu.focusPanel=name=="parts"?1:0;this.owner.menu.detailOffset=0;this.owner.render();}
     }
-    function connect(){this.owner.editorReady(this);this.layout();this.loadTexture();}
+    function connect(){this.dock(this.owner.menu.wide);this.owner.editorReady(this);this.layout();this.loadTexture();}
+    // Wide screens: the mesh docks left, the tools dock right.
+    function dock(wide)
+    {
+        if(wide==undefined)return;
+        openrm.Layout.shift(this.ui,["meshPanel","title","textureHost","textureArea","preview","retry","message","hint"],-wide.left);
+        openrm.Layout.shift(this.ui,["tools","parts","brushTab","partsTab","close"],wide.right);
+    }
     function layout()
     {
         // Native picking coordinates are pixels of the returned render target.

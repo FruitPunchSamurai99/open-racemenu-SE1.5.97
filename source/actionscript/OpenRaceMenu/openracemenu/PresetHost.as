@@ -21,7 +21,7 @@ class openracemenu.PresetHost
         if(typeof clip.initialize!="function"){this.failed(generation,"Missing entry point");return;}
         clearInterval(this.timeout);this.timeout=undefined;clip._lockroot=true;clip._x=clip._y=0;
         this.clip=clip;this.view=clip.PresetBrowser;
-        clip.initialize({entries:[],indexing:true,columns:this.columns()},this);clip.startIndex(this);
+        clip.initialize({entries:[],indexing:true,columns:this.columns(),wide:this.menu.wide.left+this.menu.wide.right},this);clip.startIndex(this);
         this.poll=setInterval(this,"tick",16);this.menu.bottomHints();this.menu.status("");
     }
     function failed(generation,reason){if(generation!=this.token)return;this.close();this.menu.status("Could not load openrm/presets.swf ("+reason+")");}

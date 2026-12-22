@@ -76,6 +76,8 @@ class openrm.PresetBrowser
     {
         var c=options.columns;this.columns={showDate:c.showDate==true,showSize:c.showSize==true,sortBy:c.sortBy=="date"||c.sortBy=="size"?c.sortBy:"name",dateFormat:c.dateFormat==undefined||c.dateFormat==""?"YYYY/MM/DD":String(c.dateFormat)};
         this.owner=host;this.entries=[];this.rows=[];this.expanded={};this.choices={};this.query="";this.offset=0;this.cursor=0;this.contexts=[];this.contextIndex=-1;this.ready=true;
+        // Wide screens: the list docks left with its host, the preview docks right.
+        if(options.wide>0)openrm.Layout.shift(this.ui,["previewBackground","name","context","image0","image1","message","viewport","resetView","spinner"],options.wide);
         // Refresh lives in the settings dropdown; Save new is F5 in the bottom bar.
         this.setupSettings();
         openrm.Layout.capitals(this.ui.title);openrm.Layout.applyCapitals(this.ui.title);

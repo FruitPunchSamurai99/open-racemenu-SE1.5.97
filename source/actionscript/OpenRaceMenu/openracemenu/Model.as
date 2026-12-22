@@ -2,6 +2,7 @@ class openracemenu.Model
 {
     var sliders;
     var categories;
+    var limited;
     var races;
     var raceForms;
     var selected;
@@ -21,7 +22,7 @@ class openracemenu.Model
         this.choices={};this.choiceCategories=[];
         this.selected=0; this.offset=0; this.query=""; this.category="all"; this.modifiedOnly=false;
         this.playerName=""; this.raceName="";
-        this.generation=0;this.categoryGeneration=0;this.nextCustomId=1000;this.presetSlot=0;
+        this.limited=false;this.generation=0;this.categoryGeneration=0;this.nextCustomId=1000;this.presetSlot=0;
     }
     static function numeric(value){return value!=undefined&&String(value).split(" ").join("").split("\t").join("").split("\r").join("").split("\n").join("")!=""&&isFinite(Number(value));}
     function reject(message){this.lastError=message;return false;}
@@ -29,13 +30,18 @@ class openracemenu.Model
     {
         this.lastError=undefined;
         if(args.length%2!=0)return this.reject("SetCategoriesList: incomplete record");
-        var next=[{name:"All",key:"all",flag:0},{name:"Race",key:"race",flag:0}];
+        var next=[{name:"All",key:"all",flag:0}];var race={name:"Race",key:"race",flag:0};
         for(var i=0;i+1<args.length;i+=2) {
-            if(args[i]==undefined||String(args[i])==""||!openracemenu.Model.numeric(args[i+1]))return this.reject("SetCategoriesList: invalid category");
-            if(Number(args[i+1])==2){next[1].name=args[i];continue;}
+            var named=args[i]!=undefined&&String(args[i])!="";
+            // Skyrim's limited menu (Looks Menu, face sculptor) sends Race without a name:
+            // the race cannot be changed there. Race and the choices beside it (Apprentice's
+            // class and trait, hidden there by Apprentice too) get no category.
+            if(Number(args[i+1])==2){if(named)race.name=args[i];else race=undefined;continue;}
+            if(!named||!openracemenu.Model.numeric(args[i+1]))return this.reject("SetCategoriesList: invalid category");
             next.push({name:args[i],flag:Number(args[i+1]),key:"native:"+args[i+1]});
         }
-        for(var c=0;c<this.choiceCategories.length;c++)next.splice(2+c,0,this.choiceCategories[c]);
+        this.limited=race==undefined;
+        if(!this.limited){next.splice(1,0,race);for(var c=0;c<this.choiceCategories.length;c++)next.splice(2+c,0,this.choiceCategories[c]);}
         this.categories=next;this.categoryGeneration++;this.category="all";this.offset=0;this.selected=0;return true;
     }
     // A choice list and its category, which follows Race (and the choice categories before it).
@@ -44,6 +50,7 @@ class openracemenu.Model
         this.choices[key]=items;
         for(var i=0;i<this.choiceCategories.length;i++)if(this.choiceCategories[i].key==key){this.choiceCategories[i].name=name;return;}
         var entry={name:name,key:key,flag:0};this.choiceCategories.push(entry);
+        if(this.limited)return;
         var at=this.categories.length;
         for(var j=0;j<this.categories.length;j++)if(this.categories[j].key=="race")at=j+1+this.choiceCategories.length-1;
         this.categories.splice(Math.min(at,this.categories.length),0,entry);this.categoryGeneration++;
