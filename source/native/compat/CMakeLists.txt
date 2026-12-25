@@ -1,5 +1,0 @@
-add_library(skee_compat STATIC src/Appearance.cpp)
-target_include_directories(skee_compat PUBLIC include PRIVATE vendor/skee64)
-target_link_libraries(skee_compat PUBLIC CommonLibSSE)
-target_compile_definitions(skee_compat PUBLIC WIN32_LEAN_AND_MEAN NOMINMAX)
-target_compile_options(skee_compat PRIVATE /utf-8 /Zc:preprocessor)
